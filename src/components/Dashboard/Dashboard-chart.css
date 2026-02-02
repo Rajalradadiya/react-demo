@@ -1,0 +1,21 @@
+.dashboard {
+  padding: 0px !important;
+  margin-top: 40px;
+}
+
+.full-width {
+  margin-bottom: 20px;
+}
+
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 1300px) {
+
+  .bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}

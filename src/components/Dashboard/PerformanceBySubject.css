@@ -1,0 +1,86 @@
+.pbs-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 0 0 1px #eee;
+}
+
+.pbs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pbs-header h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.pbs-subject {
+  color: #4f46e5;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.pbs-filters {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.pbs-filters input {
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* RANGE BUTTONS */
+.pbs-range {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.pbs-range button {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: #fff;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.pbs-range button.active {
+  background: #eef2ff;
+  border-color: #6366f1;
+  color: #4f46e5;
+}
+
+/* DONUT */
+.donut {
+  width: 240px;
+  height: 240px;
+  margin: auto;
+  border-radius: 50%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.donut::before {
+  content: "";
+  width: 160px;
+  height: 160px;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.donut span {
+  position: relative;
+  font-size: 42px;
+  font-weight: 700;
+  color: #0f172a;
+}

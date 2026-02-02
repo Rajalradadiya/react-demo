@@ -1,0 +1,152 @@
+.dashboard-side {
+  font-family: Inter, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.quick-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1.5px solid;
+  background: #fff;
+}
+
+.quick-title {
+  font-size: 12px;
+  font-weight: 500;
+  color: #1C262C;
+}
+
+.quick-value {
+  font-size: 40px;
+  font-weight: 900;
+  color: #1C262C;
+  font-style: italic;
+  margin: 0;
+}
+
+.quick-ai {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.badge {
+  font-size: 12px;
+  font-weight: 700;
+  background: #FF784E;
+  color: #fff;
+  border-radius: 10px;
+  padding: 2px 6px;
+  margin-left: 6px;
+  vertical-align: top;
+}
+
+.orange {
+  border-color: #ffb38a;
+}
+
+.green {
+  border-color: #7be495;
+}
+
+.purple {
+  border-color: #c9a7ff;
+}
+
+.card-section {
+  background: #ffffff;
+  border: 1px solid #E3E3E3;
+  border-radius: 20px;
+  padding-bottom: 16px;
+  overflow: hidden;
+}
+
+.card-section h4 {
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #F3F0FF;
+  color: #1C262C;
+  margin: 0;
+  padding: 16px 20px 16px 20px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #E3E3E3;
+}
+
+.notification-wrapper {
+  padding: 16px 20px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notification-item img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.notification-item p {
+  font-family: inter;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.focusitem-wrapper{  
+  padding: 16px 20px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.focus-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-bottom: 1px solid #E3E3E3;
+  padding-bottom: 10px;
+}
+
+.subject {
+  font-size: 14px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.topic {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.topic span {
+  color: #FF784E;
+}
+
+.view-btn {
+  width: -webkit-fill-available;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  margin: 0 20px 0 20px;
+}

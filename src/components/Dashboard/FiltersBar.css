@@ -1,0 +1,18 @@
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filters button {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: white;
+}
+
+.filters .active {
+  background: #eef2ff;
+  border-color: #6366f1;
+  color: #6366f1;
+}

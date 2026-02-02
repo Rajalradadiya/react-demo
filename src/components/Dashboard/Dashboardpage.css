@@ -1,0 +1,31 @@
+.hero-section {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    max-width: 1440px;
+    padding-bottom: 40px;
+    margin: auto;
+}
+
+.left-main {
+    width: 75%;
+}
+
+.right-main {
+    width: 30%;
+}
+
+@media (max-width: 1024px) {
+
+    .hero-section {
+        flex-direction: column;
+    }
+
+    .left-main {
+        width: auto;
+    }
+
+    .right-main {
+        width: 100%;
+    }
+}

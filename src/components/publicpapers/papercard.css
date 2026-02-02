@@ -1,0 +1,149 @@
+.paper-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 22px 26px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+  max-width: 100%;
+  margin-bottom: 20px;
+  font-family: Inter, sans-serif;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.featured {
+  background: #f4d7ff;
+  color: #a000ff;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.price {
+  background: #fff4d6;
+  color: #3d2501;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.tags-row {
+  display: flex;
+  gap: 10px;
+  margin: 14px 0;
+}
+
+.tag {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #444;
+}
+
+.tag-advanced {
+  color: #ff4d4f;
+}
+
+.tag-beginner {
+  color: #19bb27;
+}
+
+.tag-intermediate {
+  color: #eb6811;
+}
+
+.info-row {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: #667085;
+  margin-bottom: 14px;
+}
+
+.info-row span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.info-row img {
+  width: 16px;
+  height: 16px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 18px 0;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.author img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.preview {
+  padding: 8px 20px;
+  border-radius: 12px;
+  border: 1px solid #d0d5dd;
+  background: #fff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.purchase {
+  padding: 8px 22px;
+  border-radius: 12px;
+  border: none;
+  background: #5b5bf7;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+@media (max-width: 1040px) {
+
+  .top-row{
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+}

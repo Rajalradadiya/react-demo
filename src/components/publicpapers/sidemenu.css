@@ -1,0 +1,90 @@
+.side-menu {
+  width: 20%;
+  font-family: "Inter", sans-serif;
+}
+
+.filter-sec-main{  
+  padding: 20px;
+  border-radius: 20px;
+  border: 2px solid #cfa7ff;
+  background: #fff;
+}
+
+.filter-section {
+  margin-bottom: 20px;
+}
+
+.filter-section h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.radio-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #4D5555;
+}
+
+.radio-item input {
+  display: none;
+}
+
+.custom-radio {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #E3E3E3;
+  position: relative;
+  background-color: #F9F9FB
+}
+
+.radio-item input:checked + .custom-radio {
+  border-color: #4547C9;
+  background-color: #F3F0FF;
+}
+
+.radio-item input:checked + .custom-radio::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  background: #4547C9;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.action-btn {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 14px;
+  border-radius: 14px;
+  font-weight: 600;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  background: #fff;
+}
+
+.action-btn.green {
+  border: 2px solid #00DAD0;
+  color: #000;
+}
+
+.action-btn.orange {
+  border: 2px solid #FF784E;
+  color: #000;
+}
+
+.action-btn span {
+  font-size: 18px;
+}
